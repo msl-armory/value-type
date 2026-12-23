@@ -112,5 +112,11 @@ Types that never bind from a route carry none of this.
 | `ITryParse<TSelf>` | Extends `IParse`. Adds `static abstract bool TryParse(string, out TSelf)` for reflection-based binders. |
 | `ValueParser.TryParse<TSelf>` | The canonical `TryParse` body. Projects `Parse` to `bool`-plus-`out`, discarding errors. |
 
+## Contributing
+
+[CONTRIBUTING](https://github.com/msl-armory/value-type/blob/main/CONTRIBUTING.md) says how to build and test ValueTypes, and what a pull request needs. Report a vulnerability privately, as [SECURITY](https://github.com/msl-armory/value-type/blob/main/SECURITY.md) describes.
+
+[ARCHITECTURE](https://github.com/msl-armory/value-type/blob/main/ARCHITECTURE.md) explains how the parts fit together. [GOVERNANCE](https://github.com/msl-armory/value-type/blob/main/GOVERNANCE.md) says how decisions are made, and [ACCESSIBILITY](https://github.com/msl-armory/value-type/blob/main/ACCESSIBILITY.md) says how to report a barrier. Everyone who takes part follows the [code of conduct](https://github.com/msl-armory/value-type/blob/main/CODE_OF_CONDUCT.md).
+
 ---
 [Repository](https://github.com/msl-armory/value-type) · [NuGet](https://www.nuget.org/packages/MSL.ValueTypes/) · [MIT License](https://github.com/msl-armory/value-type/blob/main/LICENSE) · [Report an issue](https://github.com/msl-armory/value-type/issues)
