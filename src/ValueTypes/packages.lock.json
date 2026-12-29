@@ -10,9 +10,9 @@
       },
       "MSL.Results": {
         "type": "Direct",
-        "requested": "[1.0.1, )",
-        "resolved": "1.0.1",
-        "contentHash": "H40ETQSgN/rHAGJd/EDTKmo6+/7V9e9XauN4+F/tFNytsZfbaxZ5AcYeeZAV2wODuOVW+gnUwYoAyquhMa3IUQ=="
+        "requested": "[1.1.0, )",
+        "resolved": "1.1.0",
+        "contentHash": "EEiBVfiMGTHcJjg2MDSjxkXJFdjSzBV7qpM5cSjXGxh4DpenCbuXKpxN8XG2d4HCji58tKCvWIo1MXyvLwvTxg=="
       }
     }
   }
